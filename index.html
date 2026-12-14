@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مستلزمات مخيم ساند هيلز</title>
+<meta name="claude:search" content="صفحة طلب مستلزمات لضيوف مخيم ساند هيلز، مثل بقالة صغيرة. يختار الضيف الحطب والفحم والمويه والدلال والبرقر بالكميات، يشوف الإجمالي بالريال، ثم يرسل الطلب عبر واتساب أو ينسخه. قائمة منتجات مسعّرة برسومات، وشريط إجمالي ثابت أسفل الصفحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rakkas&display=swap" rel="stylesheet">
+<style>
+/* الفكرة: ليل الصحراء (كحلي) مع لون الجمر كلون تأكيد. قائمة بطاقات حسب القسم وشريط إجمالي ثابت بالأسفل. */
+:root{--bg:#eef1f5;--surface:#fff;--ink:#16233a;--muted:#5b6a80;--line:#d7dee8;--tile:#e4eaf2;--accent:#d9630f;--night:#14213a;--go:#178a4a;
+--display:"Rakkas","IBM Plex Sans Arabic",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1626;--surface:#172238;--ink:#eef2f8;--muted:#9babc2;--line:#2a3854;--tile:#22304d;--accent:#ff9340;--night:#0a1120;--go:#23a55c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1626;--surface:#172238;--ink:#eef2f8;--muted:#9babc2;--line:#2a3854;--tile:#22304d;--accent:#ff9340;--night:#0a1120;--go:#23a55c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;padding-bottom:150px}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--night);color:#f3f6fb;position:relative;overflow:hidden}
+.hero .wrap{padding-top:28px;padding-bottom:64px;position:relative;z-index:1}
+.hero small{color:#f6a55c;font-weight:600;letter-spacing:.02em}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.15;margin:4px 0 8px;text-wrap:balance}
+.hero p{margin:0;max-width:34em;color:#c5d0e0}
+.hero svg{position:absolute;inset:auto 0 0 0;width:100%;height:70px;display:block}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <small>Sand Hills Camp</small>
+    <h1>مستلزمات مخيم ساند هيلز</h1>
+    <p>اختر اللي تحتاجه لجلستك، وأرسل لنا الطلب على واتساب. نجهّزه لك في المخيم قبل وصولك.</p>
+  </div>
+  <svg viewBox="0 0 800 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70V44c90-30 170-30 260-6s150 20 230-8 190-26 310 6v34z" fill="#263657"/>
+    <path d="M0 70V58c120-22 220-20 330-4s220 10 300-6 120-8 170 2v20z" fill="var(--bg)"/>
+  </svg>
+</header>
+
+<style>
+main h2{font-size:1.15rem;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+main h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center}
+.item.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.pic{width:76px;height:76px;border-radius:10px;background:var(--tile);display:block}
+.item h3{margin:0;font-size:1rem;font-weight:600;line-height:1.35}
+.unit{color:var(--muted);font-size:.85rem}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap}
+.price{font-weight:700;font-variant-numeric:tabular-nums}
+.price span{font-weight:400;font-size:.8rem;color:var(--muted)}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:1.2rem;line-height:1;cursor:pointer}
+.step button.add{background:var(--accent);border-color:var(--accent);color:#fff}
+.var{margin-top:4px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 8px;max-width:100%}
+.picked{color:var(--accent);font-size:.8rem;font-weight:600}
+.step output{min-width:26px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+</style>
+<main class="wrap" id="menu"></main>
+
+<style>
+.details{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.details h2{margin:0;font-size:1.05rem}
+.details label{display:grid;gap:4px;font-size:.9rem;color:var(--muted)}
+.details input,.details textarea{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.note{color:var(--muted);font-size:.85rem;margin:14px 0 0}
+</style>
+<section class="wrap">
+  <div class="details">
+    <h2>بيانات الطلب</h2>
+    <div class="two">
+      <label for="cust-name">الاسم
+        <input id="cust-name" type="text" autocomplete="name" placeholder="اسم صاحب الحجز">
+      </label>
+      <label for="cust-date">يوم الحجز
+        <input id="cust-date" type="text" placeholder="مثال: الخميس 17 ديسمبر">
+      </label>
+    </div>
+    <label for="cust-notes">ملاحظات (اختياري)
+      <textarea id="cust-notes" rows="2" placeholder="مثال: نوصل الساعة 5 العصر"></textarea>
+    </label>
+  </div>
+  <p class="note">الأسعار بالريال السعودي. الدلال تتجهّز طازة وقت وصولكم.</p>
+</section>
+
+<style>
+.bar{position:fixed;inset:auto 0 0 0;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 24px rgba(10,17,32,.12);z-index:5}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.sum{flex:1;min-width:130px}
+.sum b{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.sum span{color:var(--muted);font-size:.85rem}
+.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+.send{background:var(--go);color:#fff;flex:1;min-width:170px}
+.copy{background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.send[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.msg{flex-basis:100%;margin:0;font-size:.85rem;color:var(--muted);min-height:1.2em}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <div class="sum"><b id="total">0 ريال</b><span id="count">ما اخترت شي للحين</span></div>
+    <button class="btn copy" id="copy" type="button">نسخ الطلب</button>
+    <a class="btn send" id="send" href="https://wa.me/" target="_blank" rel="noopener" aria-disabled="true">أرسل الطلب واتساب</a>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</div>
+
+<script>
+// رقم واتساب المخيم بصيغة دولية بدون + (مثال: 9665XXXXXXXX). إذا تُرك فارغاً يختار الضيف المحادثة بنفسه.
+const WHATSAPP = "966536120010";
+
+const pot = c => `<path d="M30 32h20l8 32H22z" fill="${c}"/><path d="M32 32l3-11h10l3 11z" fill="${c}"/><circle cx="40" cy="17" r="3.5" fill="${c}"/><path d="M50 36l17-11-2 9-13 8z" fill="${c}"/><path d="M27 38c-13 0-13 19-3 21" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/><rect x="26" y="44" width="28" height="3" fill="#fff" opacity=".35"/>`;
+const A = {
+wood:`<rect x="14" y="52" width="52" height="12" rx="6" fill="#8a5a33"/><rect x="18" y="42" width="48" height="12" rx="6" fill="#a36b3c" transform="rotate(-10 42 48)"/><circle cx="19" cy="58" r="4" fill="#d9a877"/><path d="M40 8c8 9 12 14 12 21a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 0-6 1-10 3-15z" fill="#f08a24"/><path d="M40 24c4 4 5 6 5 9a5 5 0 0 1-10 0c0-3 3-5 5-9z" fill="#ffd166"/>`,
+coal:`<path d="M22 20h36l4 46H18z" fill="#3b4150"/><rect x="22" y="13" width="36" height="8" rx="2" fill="#596173"/><path d="M40 34c5 5 7 8 7 12a7 7 0 0 1-14 0c0-4 4-7 7-12z" fill="#f08a24"/>`,
+match:`<rect x="14" y="34" width="52" height="28" rx="3" fill="#2d6f8e"/><rect x="14" y="52" width="52" height="10" fill="#7a4a2a"/><rect x="38" y="10" width="4" height="26" fill="#e2c08d" transform="rotate(25 40 23)"/><circle cx="46" cy="11" r="4.5" fill="#d6452f"/>`,
+chicken:`<ellipse cx="34" cy="34" rx="21" ry="16" fill="#d98a3d" transform="rotate(-35 34 34)"/><ellipse cx="30" cy="29" rx="9" ry="5" fill="#eeb06a" transform="rotate(-35 30 29)"/><rect x="44" y="45" width="22" height="7" rx="3.5" fill="#f3e6cf" transform="rotate(40 44 45)"/><circle cx="62" cy="62" r="5" fill="#f3e6cf"/><circle cx="56" cy="66" r="5" fill="#f3e6cf"/>`,
+kebab:`<g transform="rotate(-20 40 40)"><rect x="4" y="38.5" width="72" height="3" rx="1.5" fill="#9aa3ad"/><rect x="18" y="30" width="44" height="20" rx="10" fill="#8a4b2d"/><path d="M28 31v18M36 31v18M44 31v18M52 31v18" stroke="#5e2f1a" stroke-width="2"/></g>`,
+shish:`<g transform="rotate(-20 40 40)"><rect x="4" y="38.5" width="72" height="3" rx="1.5" fill="#9aa3ad"/><rect x="14" y="31" width="14" height="18" rx="3" fill="#e2a24a"/><rect x="30" y="32" width="8" height="16" rx="3" fill="#5c9a45"/><rect x="40" y="31" width="14" height="18" rx="3" fill="#e2a24a"/><rect x="56" y="32" width="8" height="16" rx="3" fill="#d6452f"/></g>`,
+corn:`<ellipse cx="40" cy="36" rx="12" ry="26" fill="#f4c430"/><path d="M34 16v40M40 12v46M46 16v40" stroke="#d9a514" stroke-width="2"/><path d="M27 42c0 18 6 28 13 28s13-10 13-28c-4 9-8 12-13 12s-9-3-13-12z" fill="#5c9a45"/>`,
+coffee:pot("#c9982f"),
+tea:pot("#b7483a"),
+karak:pot("#8a623f"),
+water:`<g fill="#4aa3d8"><rect x="19" y="20" width="11" height="30" rx="4"/><rect x="34.500" y="20" width="11" height="30" rx="4"/><rect x="50" y="20" width="11" height="30" rx="4"/></g><g fill="#1f6fa3"><rect x="21.500" y="14" width="6" height="6" rx="1"/><rect x="37" y="14" width="6" height="6" rx="1"/><rect x="52.500" y="14" width="6" height="6" rx="1"/></g><rect x="13" y="42" width="54" height="24" rx="3" fill="#c9a26b"/><rect x="13" y="50" width="54" height="4" fill="#a88350"/>`,
+soda:`<rect x="27" y="16" width="26" height="50" rx="6" fill="#d6452f"/><rect x="27" y="34" width="26" height="12" fill="#fff" opacity=".85"/><rect x="31" y="12" width="18" height="6" rx="2" fill="#aab2bb"/>`,
+ice:`<rect x="14" y="36" width="26" height="26" rx="5" fill="#9fd3ee"/><rect x="40" y="38" width="26" height="26" rx="5" fill="#7fc1e4"/><rect x="27" y="14" width="26" height="26" rx="5" fill="#bfe4f6"/><path d="M32 20l8 8M20 42l8 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`,
+dates:`<g fill="#6b3a22"><ellipse cx="30" cy="36" rx="8" ry="5" transform="rotate(-20 30 36)"/><ellipse cx="46" cy="33" rx="8" ry="5" transform="rotate(15 46 33)"/><ellipse cx="39" cy="42" rx="8" ry="5"/><ellipse cx="54" cy="42" rx="8" ry="5" transform="rotate(-15 54 42)"/><ellipse cx="25" cy="44" rx="8" ry="5" transform="rotate(10 25 44)"/></g><path d="M12 46h56c0 12-10 20-28 20S12 58 12 46z" fill="#c9982f"/>`,
+bread:`<ellipse cx="40" cy="50" rx="27" ry="12" fill="#c98f4c"/><ellipse cx="40" cy="42" rx="27" ry="12" fill="#dba963"/><ellipse cx="40" cy="34" rx="27" ry="12" fill="#ecc582"/><g fill="#c98f4c"><circle cx="30" cy="32" r="2.500"/><circle cx="44" cy="30" r="2"/><circle cx="52" cy="36" r="2.500"/><circle cx="38" cy="38" r="2"/></g>`,
+marsh:`<rect x="38.500" y="8" width="3" height="64" rx="1.500" fill="#a36b3c" transform="rotate(30 40 40)"/><g transform="rotate(30 40 40)"><rect x="31" y="14" width="18" height="14" rx="5" fill="#fff"/><rect x="31" y="30" width="18" height="14" rx="5" fill="#ffd9e2"/><rect x="31" y="46" width="18" height="14" rx="5" fill="#fff"/></g>`,
+cups:`<path d="M24 22h32l-5 44H29z" fill="#f3f6fb"/><path d="M24 22h32l-1 8H25z" fill="#d9630f"/><path d="M26 38h28l-1 8H27z" fill="#cfd8e4"/>`
+};
+
+const burger = p => `<path d="M14 34c0-14 12-22 26-22s26 8 26 22z" fill="#dba04f"/><g fill="#f6e7c8"><circle cx="30" cy="22" r="1.800"/><circle cx="40" cy="18" r="1.800"/><circle cx="50" cy="23" r="1.800"/></g><rect x="12" y="36" width="56" height="6" rx="3" fill="#5c9a45"/><rect x="14" y="43" width="52" height="10" rx="4" fill="${p}"/><path d="M14 55h52v4a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z" fill="#dba04f"/>`;
+const jerry = `<path d="M20 28l8-10h20v6h8a4 4 0 0 1 4 4v36a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#4aa3d8"/><rect x="30" y="11" width="12" height="8" rx="2" fill="#1f6fa3"/><path d="M28 38l24 22M52 38L28 60" stroke="#fff" stroke-width="3" opacity=".5"/>`;
+Object.assign(A, {
+cubes:`<rect x="15" y="40" width="23" height="23" rx="4" fill="#f6e7c8"/><rect x="42" y="40" width="23" height="23" rx="4" fill="#ead3a4"/><rect x="28" y="20" width="23" height="23" rx="4" fill="#fff4dc"/><path d="M40 4c5 5 7 8 7 12a7 7 0 0 1-14 0c0-4 4-7 7-12z" fill="#f08a24"/>`,
+lighter:`<rect x="28" y="32" width="24" height="36" rx="5" fill="#d6452f"/><rect x="30" y="22" width="20" height="12" rx="2" fill="#aab2bb"/><path d="M40 4c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 3-6 6-10z" fill="#f08a24"/>`,
+jerry5:jerry, jerry15:jerry,
+mint:pot("#3f9a63"), green:pot("#7d9a3f"), black:pot("#3b2a22"),
+beef:burger("#6b3a22"), chick:burger("#e2a24a"),
+buns:`<path d="M14 40c0-14 12-22 26-22s26 8 26 22z" fill="#dba04f"/><g fill="#f6e7c8"><circle cx="30" cy="28" r="1.800"/><circle cx="40" cy="24" r="1.800"/><circle cx="50" cy="29" r="1.800"/></g><path d="M14 46h52v6a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z" fill="#c98f4c"/>`,
+plates:`<ellipse cx="40" cy="48" rx="28" ry="13" fill="#fff" stroke="#b9c4d3" stroke-width="2"/><ellipse cx="40" cy="42" rx="28" ry="13" fill="#fff" stroke="#b9c4d3" stroke-width="2"/><ellipse cx="40" cy="42" rx="17" ry="7" fill="#e4eaf2"/>`
+});
+
+Object.assign(A, {
+pk1:A.wood, pk2:burger("#6b3a22"),
+top:`<rect x="14" y="30" width="34" height="34" rx="4" fill="#f4c430" transform="rotate(-8 31 47)"/><circle cx="25" cy="44" r="3" fill="#d9a514"/><circle cx="37" cy="54" r="2.500" fill="#d9a514"/><circle cx="54" cy="28" r="14" fill="#d6452f"/><circle cx="54" cy="28" r="8" fill="#ef7d6b"/>`,
+tissue:`<path d="M32 40c-2-10 2-20 8-26 2 8 8 12 8 26z" fill="#fff" stroke="#b9c4d3" stroke-width="1.500"/><rect x="14" y="38" width="52" height="26" rx="4" fill="#4aa3d8"/><ellipse cx="40" cy="39" rx="13" ry="3" fill="#1f6fa3"/>`,
+bags:`<path d="M24 28c-6 10-8 22-6 34 1 4 4 6 8 6h28c4 0 7-2 8-6 2-12 0-24-6-34z" fill="#3b4150"/><path d="M30 28l-4-12 8 4 6-6 6 6 8-4-4 12z" fill="#596173"/><rect x="30" y="26" width="20" height="4" rx="2" fill="#d6452f"/>`,
+grill:`<path d="M14 30h52a26 20 0 0 1-52 0z" fill="#3b4150"/><rect x="12" y="26" width="56" height="5" rx="2.500" fill="#aab2bb"/><path d="M28 48l-8 22M52 48l8 22M40 50v20" stroke="#596173" stroke-width="4" stroke-linecap="round"/><path d="M30 20c0-4 4-4 4-8M40 20c0-4 4-4 4-8M50 20c0-4 4-4 4-8" stroke="#f08a24" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+fire:`<path d="M40 8c14 14 20 24 20 36a20 20 0 0 1-40 0c0-8 5-14 9-19 1 6 4 9 6 9 0-10 2-18 5-26z" fill="#f08a24"/><path d="M40 38c6 6 8 10 8 15a8 8 0 0 1-16 0c0-5 4-9 8-15z" fill="#ffd166"/>`
+});
+
+const MENU = [
+ ["البكجات", [
+  ["pk1","بكج الشبّة","حطب + مكعبات توليع + ولاعة + دلّة شاهي",125],
+  ["pk2","بكج البرقر","برقر لحم 12 + خبز 16 + إضافات + كرتون غازيات",145]]],
+ ["الشبّة", [
+  ["wood","حطب","ربطة",100],
+  ["coal","فحم","كيس",60],
+  ["cubes","مكعبات توليع للفحم","علبة",10],
+  ["lighter","ولاعة","حبة",5]]],
+ ["المويه والمشروبات الباردة", [
+  ["water","مويه شرب","كرتون 24 حبة",20],
+  ["jerry5","جركل مويه","5 لتر",8],
+  ["jerry15","جركل مويه","15 لتر",15],
+  ["soda","مشروبات غازية","كرتون",45,["بيبسي","بيبسي دايت","سفن أب","ميرندا برتقال","ماونتن ديو"]],
+  ["ice","ثلج","كيس",10]]],
+ ["الدلال", [
+  ["tea","دلّة شاهي","دلّة",25],
+  ["karak","دلّة كرك","دلّة",30],
+  ["coffee","دلّة قهوة","دلّة",35],
+  ["mint","دلّة نعناع","دلّة",25],
+  ["green","دلّة شاهي أخضر","دلّة",25],
+  ["black","دلّة بلاك كوفي من دانكن","دلّة",60]]],
+ ["البرقر", [
+  ["beef","برقر لحم","12 قطعة",75],
+  ["chick","برقر دجاج","12 قطعة",60],
+  ["buns","خبز برقر","8 حبات",10],
+  ["top","إضافات البرقر","تكفي 12 برقر: جبن شرائح + كاتشب ومايونيز + خس وطماطم",35]]],
+ ["حلا وتسالي", [
+  ["marsh","مارشميلو مع أعواد","كيس",20],
+  ["dates","تمر","علبة",30]]],
+ ["لوازم السفرة", [
+  ["cups","أكواب ورق","ربطة",10],
+  ["plates","صحون ورق","ربطة",10],
+  ["tissue","مناديل","علبة",5],
+  ["bags","أكياس نفايات","ربطة",8]]],
+ ["خدمات", [
+  ["grill","تأجير شواية مع ملقط","لليوم",40],
+  ["fire","نولّع لك الشبّة قبل وصولك","مرة واحدة",20]]]
+];
+
+const qty = {};
+const $ = id => document.getElementById(id);
+const menu = $("menu");
+
+menu.innerHTML = MENU.map(([cat, items]) => `<h2>${cat}</h2><div class="grid">` + items.map(([id, name, unit, price, vars]) =>
+ `<article class="item" data-id="${id}">
+   <svg class="pic" viewBox="0 0 80 80" role="img" aria-label="${name}">${A[id]}</svg>
+   <div><h3>${name}</h3><div class="unit">${unit}</div>${vars ? `<select class="var" id="v-${id}" aria-label="نوع ${name}">${vars.map(v => `<option>${v}</option>`).join("")}</select><div class="picked" id="s-${id}"></div>` : ""}
+    <div class="row"><div class="price">${price} <span>ريال</span></div>
+     <div class="step">
+      <button type="button" data-d="-1" aria-label="نقّص ${name}">−</button>
+      <output id="q-${id}">0</output>
+      <button type="button" class="add" data-d="1" aria-label="زوّد ${name}">+</button>
+     </div></div></div>
+  </article>`).join("") + `</div>`).join("");
+
+function orderText(){
+  const lines = []; let total = 0, count = 0;
+  for (const [, items] of MENU) for (const [id, name, unit, price, vars] of items)
+    for (const [key, label] of (vars ? vars.map(v => [id + "|" + v, name + " - " + v]) : [[id, name]])){
+      const q = qty[key] || 0; if (!q) continue;
+      total += q * price; count += q;
+      lines.push(`• ${label} (${unit}) × ${q} = ${q * price} ريال`);
+    }
+  let t = "طلب مستلزمات - مخيم ساند هيلز\n";
+  const n = $("cust-name").value.trim(), d = $("cust-date").value.trim(), o = $("cust-notes").value.trim();
+  if (n) t += `الاسم: ${n}\n`;
+  if (d) t += `يوم الحجز: ${d}\n`;
+  t += "\n" + lines.join("\n") + `\n\nالإجمالي: ${total} ريال`;
+  if (o) t += `\nملاحظات: ${o}`;
+  return {text: t, total, count};
+}
+
+function refresh(){
+  const {text, total, count} = orderText();
+  $("total").textContent = total + " ريال";
+  $("count").textContent = count ? `عدد الأصناف المختارة: ${count}` : "ما اخترت شي للحين";
+  const send = $("send");
+  send.setAttribute("aria-disabled", count ? "false" : "true");
+  send.href = "https://wa.me/" + WHATSAPP + (count ? "?text=" + encodeURIComponent(text) : "");
+}
+
+menu.addEventListener("click", e => {
+  const b = e.target.closest("button[data-d]"); if (!b) return;
+  const card = b.closest(".item"), id = card.dataset.id, sel = $("v-" + id);
+  const key = sel ? id + "|" + sel.value : id;
+  qty[key] = Math.max(0, Math.min(50, (qty[key] || 0) + Number(b.dataset.d)));
+  sync(card);
+  $("msg").textContent = "";
+  refresh();
+});
+function sync(card){
+  const id = card.dataset.id, sel = $("v-" + id);
+  if (!sel){ $("q-" + id).textContent = qty[id] || 0; card.classList.toggle("on", qty[id] > 0); return; }
+  $("q-" + id).textContent = qty[id + "|" + sel.value] || 0;
+  const picked = [...sel.options].map(o => [o.value, qty[id + "|" + o.value] || 0]).filter(x => x[1]);
+  $("s-" + id).textContent = picked.map(x => x[0] + " × " + x[1]).join("، ");
+  card.classList.toggle("on", picked.length > 0);
+}
+menu.addEventListener("change", e => { if (e.target.matches("select.var")) sync(e.target.closest(".item")); });
+["cust-name","cust-date","cust-notes"].forEach(id => $(id).addEventListener("input", refresh));
+
+$("send").addEventListener("click", e => {
+  if (!orderText().count){ e.preventDefault(); $("msg").textContent = "اختر صنف واحد على الأقل قبل الإرسال."; }
+});
+$("copy").addEventListener("click", async () => {
+  const {text, count} = orderText();
+  if (!count){ $("msg").textContent = "اختر صنف واحد على الأقل قبل النسخ."; return; }
+  try { await navigator.clipboard.writeText(text); $("msg").textContent = "تم نسخ الطلب. الصقه في محادثة واتساب مع المخيم."; }
+  catch { $("msg").textContent = "ما قدرنا ننسخ تلقائياً. استخدم زر واتساب."; }
+});
+refresh();
+</script>
+</body>
+</html>
